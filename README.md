@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="lib/assets/app_icon/app_icon.png" width="140" alt="Faith logo" />
+
 # Faith
 
 **Read. Study. Pray. Share the Gospel.**
@@ -26,6 +28,10 @@ A cross-platform Flutter app for Bible reading and study, prayer life, and evang
 | 🔍 | **Study** | Strong's Greek and Hebrew numbers, KJV definitions, Webster's 1828 dictionary, and a notes manager for every verse. |
 
 ## 📸 Screenshots
+
+<p align="center">
+  <img src="lib/assets/screenshots/android/android_dashboard.png" width="260" alt="Faith dashboard on Android" />
+</p>
 
 <details open>
 <summary><b>Android</b></summary>
